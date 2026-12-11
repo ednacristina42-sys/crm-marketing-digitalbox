@@ -25,10 +25,11 @@
    "type": "REEL",
    "title": "Orçamento enviado… e o cliente desapareceu?",
    "caption": "Orçamento enviado… e silêncio. 👻\n\nNa maioria das vezes o cliente não desistiu — simplesmente esqueceu-se. Um follow-up automático no momento certo recupera vendas que já davam como perdidas.\n\nEscreva FOLLOW no nosso WhatsApp e mostramos como funciona.\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #vendas #crm",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d02_story.jpg",
-   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@b1ec37c883625f3dc2885b9b461164cf36b62381/campanha/d02_reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d02_cover.jpg",
-   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d02_reel.mp4"
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d02_story.jpg",
+   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@8589d06b308c3153541caaf95d749e3ba69b2fac/campanha/v2/d02_reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d02_cover.jpg",
+   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d02_reel.mp4",
+   "versao": "v2"
   },
   {
    "day": 3,
@@ -36,8 +37,9 @@
    "type": "IMAGEM",
    "title": "Frase — resposta rápida",
    "caption": "Hoje, quem responde primeiro costuma vender primeiro. ⚡\n\nCom respostas automáticas no WhatsApp e no Instagram, nenhum cliente fica à espera — nem ao domingo.\n\nQuer saber como? Fale connosco.\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #atendimentoaocliente",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d03_story.jpg",
-   "image_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d03_post.jpg"
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d03_story.jpg",
+   "image_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d03_post.jpg",
+   "versao": "v2"
   },
   {
    "day": 4,
@@ -45,15 +47,16 @@
    "type": "CARROSSEL",
    "title": "Site, Google Ads ou Instagram? Por onde começar",
    "caption": "\"Por onde começo?\" — é a pergunta que mais ouvimos. 🤔\n\nCom pouco orçamento, a ordem importa: primeiro ser encontrado, depois aparecer a quem procura, e por fim construir confiança.\n\nGuarde este post para não se esquecer 📌\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #googleads #sites #instagrammarketing",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_story.jpg",
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_story.jpg",
    "image_urls": [
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide1.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide2.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide3.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide4.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide5.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d04_slide6.jpg"
-   ]
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide1.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide2.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide3.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide4.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide5.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d04_slide6.jpg"
+   ],
+   "versao": "v2"
   },
   {
    "day": 5,
@@ -61,10 +64,11 @@
    "type": "VIDEO",
    "title": "Como funciona um CRM em 3 passos",
    "caption": "CRM parece complicado, mas é simples: é o sítio onde nenhum cliente se perde. 🗂️\n\n1️⃣ O contacto entra\n2️⃣ É acompanhado automaticamente\n3️⃣ Vira cliente — e sabe de onde veio\n\nCriamos CRMs à medida para PME em Portugal.\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #crm #gestaodeclientes",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d05_story.jpg",
-   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@b1ec37c883625f3dc2885b9b461164cf36b62381/campanha/d05_reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d05_cover.jpg",
-   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d05_reel.mp4"
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d05_story.jpg",
+   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@8589d06b308c3153541caaf95d749e3ba69b2fac/campanha/v2/d05_reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d05_cover.jpg",
+   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d05_reel.mp4",
+   "versao": "v2"
   },
   {
    "day": 6,
@@ -72,8 +76,9 @@
    "type": "IMAGEM",
    "title": "Mito vs Verdade — anúncios",
    "caption": "Mito ou verdade? 🧐\n\nJá ouvimos esta frase de restaurantes, clínicas, oficinas e empresas de serviços. Quando analisamos as campanhas, o problema raramente é o setor: é quem está a ver o anúncio, o que ele diz e para onde leva.\n\nQuer uma análise às suas campanhas? Fale connosco.\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #metaads #googleads #publicidadedigital",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d06_story.jpg",
-   "image_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d06_post.jpg"
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d06_story.jpg",
+   "image_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d06_post.jpg",
+   "versao": "v2"
   },
   {
    "day": 7,
@@ -81,10 +86,11 @@
    "type": "REEL",
    "title": "3 sinais de que o seu site está a afastar clientes",
    "caption": "O seu site pode estar a perder clientes sem dar por isso. 🚩\n\nLento, desformatado no telemóvel ou sem contacto à vista — basta um destes para o visitante ir à concorrência.\n\nEscreva SITE no WhatsApp e fazemos uma análise gratuita.\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #criacaodesites #webdesign",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d07_story.jpg",
-   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@b1ec37c883625f3dc2885b9b461164cf36b62381/campanha/d07_reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d07_cover.jpg",
-   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d07_reel.mp4"
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d07_story.jpg",
+   "video_url": "https://cdn.jsdelivr.net/gh/ednacristina42-sys/crm-marketing-digitalbox@8589d06b308c3153541caaf95d749e3ba69b2fac/campanha/v2/d07_reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d07_cover.jpg",
+   "video_url_fallback": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d07_reel.mp4",
+   "versao": "v2"
   },
   {
    "day": 8,
@@ -92,15 +98,16 @@
    "type": "CARROSSEL",
    "title": "O que um assistente de IA pode fazer pela sua empresa",
    "caption": "A inteligência artificial já não é coisa do futuro — é uma ferramenta de trabalho. 🤖\n\nAtendimento, vendas, conteúdo e gestão: estas são as áreas onde um assistente de IA mais poupa tempo a uma PME.\n\nQual destas lhe dava mais jeito? 👇\n\n📲 Fale connosco no WhatsApp: +351 967 395 254\n🌐 marketingdigitalbox.pt\n\n#marketingdigital #automacao #pmeportugal #empreendedorismo #marketingdigitalbox #inteligenciaartificial #ia #chatbot",
-   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_story.jpg",
+   "story_url": "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_story.jpg",
    "image_urls": [
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide1.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide2.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide3.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide4.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide5.jpg",
-    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/d08_slide6.jpg"
-   ]
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide1.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide2.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide3.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide4.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide5.jpg",
+    "https://raw.githubusercontent.com/ednacristina42-sys/crm-marketing-digitalbox/media-campanha/campanha/v2/d08_slide6.jpg"
+   ],
+   "versao": "v2"
   },
   {
    "day": 9,
